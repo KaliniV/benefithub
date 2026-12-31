@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: benefithub
+
+benefithub:
+  display-name: Benefithub
